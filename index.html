@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Image Gallery</h1>
+        <p>HTML • CSS • JavaScript</p>
+    </header>
+
+    <!-- Filter Buttons -->
+
+    <div class="filter-buttons">
+
+        <button class="active" data-filter="all">
+            All
+        </button>
+
+        <button data-filter="nature">
+            Nature
+        </button>
+
+        <button data-filter="River">
+            River
+        </button>
+
+        <button data-filter="animals">
+            Animals
+        </button>
+
+    </div>
+
+    <!-- Gallery -->
+
+    <section class="gallery">
+
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/1015/600/400">
+        </div>
+
+        <div class="gallery-item River">
+            <img src="https://picsum.photos/id/1011/600/400">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://picsum.photos/id/1025/600/400">
+        </div>
+
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/1043/600/400">
+        </div>
+
+        <div class="gallery-item River">
+            <img src="https://picsum.photos/id/1035/600/400">
+        </div>
+
+        <div class="gallery-item animals">
+            <img src="https://picsum.photos/id/237/600/400">
+        </div>
+
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/1069/600/400">
+        </div>
+
+        <div class="gallery-item River">
+            <img src="https://picsum.photos/id/1050/600/400">
+        </div>
+
+    </section>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">
+            <i class="fa-solid fa-angle-left"></i>
+        </button>
+
+        <img class="lightbox-image">
+
+        <button class="next">
+            <i class="fa-solid fa-angle-right"></i>
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
